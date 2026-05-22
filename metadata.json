@@ -1,0 +1,6 @@
+{
+  "name": "Coastal Pulse",
+  "description": "Premium surf forecast and coastal weather application featuring waves, winds, tides, solar/lunar data, and a 24-hour preview with AI-powered forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
